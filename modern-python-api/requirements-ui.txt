@@ -1,0 +1,4 @@
+# Optional Streamlit demo UI — not required by the API or tests
+streamlit>=1.40
+pandas>=2.0
+requests>=2.31
