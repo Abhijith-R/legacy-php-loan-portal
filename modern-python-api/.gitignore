@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+loans.db
+logs/
+.pytest_cache/
