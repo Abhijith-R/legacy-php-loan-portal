@@ -19,6 +19,12 @@ Then open http://localhost:8000
 
 No composer, no framework, no migrations, no tests. That's the point.
 
+## Documentation
+
+DeepWiki-style docs live in [`docs/`](docs/README.md):
+[architecture](docs/architecture.md) · [data & flows](docs/data-and-flows.md) ·
+[API reference](docs/api.md) · [security](docs/security.md)
+
 ## What's in here
 
 | File        | Purpose                                                        |
